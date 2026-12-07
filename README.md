@@ -1,8 +1,8 @@
 # Информатика ОГЭ 2027 — приложение
 
-Последняя версия: **1.0** — Первая полная версия: теория, разбор номеров 1–16, три демоверсии ФИПИ, банк задач, лента, автообновление
+Последняя версия: **1.1** — Верхняя плашка больше не перекрывает экран; кнопка «Скачать последний index.html»
 
-- **[Скачать APK](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/Informatika-OGE-1.0.apk)** (Android, ~26 МБ)
+- **[Скачать APK](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/Informatika-OGE-1.1.apk)** (Android, ~26 МБ)
 - [index.html](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/index.html) — офлайн-сайт, открывается в любом браузере
 
 Приложение само проверяет этот репозиторий и загружает новые версии. Версию 1.0 нужно один раз установить вручную,
