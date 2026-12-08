@@ -1,8 +1,8 @@
 # Информатика ОГЭ 2027 — приложение
 
-Последняя версия: **1.6** — Подсказка обновить APK — тогда уйдут светлые полосы
+Последняя версия: **1.7** — курс Ивана Викторовича, свои решения по критериям ОГЭ, обновление силами приложения
 
-- **[Скачать APK](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/Informatika-OGE-1.6.apk)** (Android, ~26 МБ)
+- **[Скачать APK](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/Informatika-OGE-1.7.apk)** (Android, ~26 МБ)
 - [index.html](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/index.html) — офлайн-сайт, открывается в любом браузере
 
 Приложение само проверяет этот репозиторий и загружает новые версии. Версию 1.0 нужно один раз установить вручную,
