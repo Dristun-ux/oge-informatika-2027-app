@@ -1,9 +1,9 @@
 # Информатика ОГЭ 2027 — приложение
 
-Последняя версия: **1.7** — курс Ивана Викторовича, свои решения по критериям ОГЭ, обновление силами приложения
+Последняя версия: **1.8** — обновления теперь приходят из нового репозитория Dristun-ux
 
-- **[Скачать APK](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/Informatika-OGE-1.7.apk)** (Android, ~26 МБ)
-- [index.html](https://github.com/sigma-mmm/informatika-oge-2027-app/raw/main/index.html) — офлайн-сайт, открывается в любом браузере
+- **[Скачать APK](https://github.com/Dristun-ux/oge-informatika-2027-app/raw/main/Informatika-OGE-1.8.apk)** (Android, ~26 МБ)
+- [index.html](https://github.com/Dristun-ux/oge-informatika-2027-app/raw/main/index.html) — офлайн-сайт, открывается в любом браузере
 
 Приложение само проверяет этот репозиторий и загружает новые версии. Версию 1.0 нужно один раз установить вручную,
 дальше обновления приходят сами: внизу экрана появится «Загружена версия … — Обновить».
